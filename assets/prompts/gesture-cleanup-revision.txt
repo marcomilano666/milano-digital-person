@@ -1,0 +1,25 @@
+Please revise the existing HeyGen video with these gesture and cleanup requirements.
+
+Hands and gestures:
+- Keep moderate, natural, professional hand gestures.
+- Do not make the avatar completely static.
+- Use occasional small open-palm gestures and subtle emphasis gestures.
+- Avoid constant hand movement, exaggerated waving, distorted fingers, unnatural wrists, and hands covering the face.
+
+Gloves:
+- Remove all gloves completely.
+- No black gloves, leather gloves, tactical gloves, fingerless gloves, fashion gloves, hand armor, or dark hand coverings.
+- Hands must be bare and natural.
+- If bare hands cannot be rendered reliably, crop the scene tighter so hands are not visible.
+
+Subtitles and text:
+- Keep only intended subtitles.
+- Remove any extra multi-line script text at the bottom.
+- Do not show full transcript blocks, prompt text, production notes, or overlapping graphics.
+- Place subtitles in the lower safe area.
+
+Keep:
+- Spoken language:
+- Subtitle language:
+- Milano's likeness as a Chinese woman.
+- Professional university teacher / education consultant style.

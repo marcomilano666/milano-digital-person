@@ -1,0 +1,4 @@
+interface:
+  display_name: "Milano Digital Person"
+  short_description: "Generate and refine HeyGen avatar videos"
+  default_prompt: "Use $milano-digital-person to generate or revise my HeyGen digital human video."

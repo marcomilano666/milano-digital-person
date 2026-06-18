@@ -1,0 +1,33 @@
+Create a professional HeyGen digital human video for Milano.
+
+Goal:
+- A polished personal-brand self-introduction video for an educator and education consultant.
+
+Identity:
+- Milano is Chinese.
+- Preserve her real facial identity from the primary reference photo.
+- Do not create a generic Asian influencer avatar.
+
+Inputs to include:
+- Primary identity photo:
+- Secondary style photo:
+- Voice reference audio:
+- HeyGen session link, if continuing:
+
+Video style:
+- Vertical 9:16.
+- Head-and-shoulders or chest-up talking avatar.
+- Professional university teacher / education consultant look.
+- Clean neutral background.
+- Natural subtle head motion and moderate professional hand gestures.
+
+Text:
+- Spoken language:
+- Subtitle language:
+- Script:
+
+Quality constraints:
+- No gloves.
+- No distorted hands.
+- No extra bottom script text.
+- No subtitles covering the face.
